@@ -1,0 +1,6 @@
+{
+  "name": "Paladin",
+  "description": "A gamified history learning application with immersive campaigns, story arcs, interactive quizzes, chronological matching, and a pantheon leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
